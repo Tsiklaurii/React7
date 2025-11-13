@@ -11,12 +11,12 @@ import selfCareImg from '../assets/images/self_care.svg'
 
 const Content = () => {
     return (
-        <div className="flex items-center justify-center min-h-screen bg-[#0E1323]">
-            <div className="flex gap-[30px] h-[518px] w-[1110px]">
+        <div className="flex xl:items-center justify-center min-h-screen bg-[#0E1323] py-20 xl:py-0">
+            <div className="flex flex-col gap-6 xl:flex xl:flex-row xl:gap-[30px] xl:h-[518px] xl:w-[1110px]">
 
                 <Profile name="Jeremy Robson" profileImg={profileImg} />
 
-                <div className="flex gap-[30px] flex-wrap">
+                <div className="flex flex-col gap-6 xl:flex-row xl:gap-[30px] flex-wrap">
                     <Tasks workImg={workImg} task="Work" hrs="32" lastWeekHrs="36" />
                     <Tasks workImg={playImg} task="Play" hrs="10" lastWeekHrs="8" />
                     <Tasks workImg={studyImg} task="Study" hrs="4" lastWeekHrs="7" />
