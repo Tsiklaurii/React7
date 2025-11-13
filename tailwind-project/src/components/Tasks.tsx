@@ -8,15 +8,15 @@ type TaskProps = {
 
 const Tasks = ({ workImg, task, hrs, lastWeekHrs }: TaskProps) => {
     return (
-        <div className="max-w-[255px] w-full h-[244px] relative">
-            <img src={workImg} alt="workImg" className="absolute max-w-[255px] w-full" />
-            <div className="max-w-[255px] w-full h-[199px] bg-[#1C204B] rounded-[15px] absolute bottom-0 p-[29px_35px_0px_30px]">
+        <div className="w-[255px] h-[244px] relative">
+            <img src={workImg} alt="Task Img" className="absolute max-w-[255px] w-full" />
+            <div className="max-w-[255px] w-full h-[199px] bg-[#1C204B] rounded-[15px] absolute bottom-0 p-[29px_35px_0px_30px] hover:bg-[#33397A] cursor-pointer transition-colors">
                 <div className="flex justify-between items-center">
                     <p className="text-[#FFFFFF] font-rubik text-[18px]">{task}</p>
-                    <div className="flex gap-[2px] cursor-pointer">
-                        <div className="w-[4px] h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
-                        <div className="w-[4px] h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
-                        <div className="w-[4px] h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
+                    <div className="flex gap-0.5 cursor-pointer">
+                        <div className="w-1 h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
+                        <div className="w-1 h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
+                        <div className="w-1 h-[5px] bg-[#D8D8D8] rounded-[50%]"></div>
                     </div>
                 </div>
                 <h1 className="text-[#FFFFFF] font-rubik text-[56px]">{hrs}hrs</h1>
