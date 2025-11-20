@@ -17,12 +17,12 @@ const Content = () => {
                 <Profile name="Jeremy Robson" profileImg={profileImg} />
 
                 <div className="flex flex-col gap-6 xl:flex-row xl:gap-[30px] flex-wrap">
-                    <Tasks workImg={workImg} task="Work" hrs="32" lastWeekHrs="36" />
-                    <Tasks workImg={playImg} task="Play" hrs="10" lastWeekHrs="8" />
-                    <Tasks workImg={studyImg} task="Study" hrs="4" lastWeekHrs="7" />
-                    <Tasks workImg={exerciseImg} task="Exercise" hrs="4" lastWeekHrs="5" />
-                    <Tasks workImg={socialImg} task="Social" hrs="5" lastWeekHrs="10" />
-                    <Tasks workImg={selfCareImg} task="Self Care" hrs="2" lastWeekHrs="2" />
+                    <Tasks taskImg={workImg} task="Work" hrs="32" lastWeekHrs="36" />
+                    <Tasks taskImg={playImg} task="Play" hrs="10" lastWeekHrs="8" />
+                    <Tasks taskImg={studyImg} task="Study" hrs="4" lastWeekHrs="7" />
+                    <Tasks taskImg={exerciseImg} task="Exercise" hrs="4" lastWeekHrs="5" />
+                    <Tasks taskImg={socialImg} task="Social" hrs="5" lastWeekHrs="10" />
+                    <Tasks taskImg={selfCareImg} task="Self Care" hrs="2" lastWeekHrs="2" />
                 </div>
             </div>
         </div>
